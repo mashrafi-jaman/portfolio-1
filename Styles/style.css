@@ -1,0 +1,87 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 226px;
+}
+
+
+.open-sans-normal{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.nav-title{
+    font-weight: 800;
+    font-size: 45px;
+}
+.r-color{
+    color: #FD6E0A;
+}
+nav ul li a{
+    text-decoration: none;
+}
+nav ul li{
+    list-style: none;
+    margin-left: 50px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    margin-right: 230px;
+
+}
+.dark-2{
+    color: #474747;
+}
+.butt{
+    font-weight: bold;
+    font-size: 20px;
+    padding: 18px 35px 19px 36px;
+    color: white;
+    background-color: #FD6E0A;
+    border-radius: 10px;
+    border: none;
+}
+/* Banner Styles */
+.Banner{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 38px 0px 230px;
+}
+.Banner-greedings{
+    font-weight: 600;
+    font-size: 45px;
+}
+.Banner-title{
+    font-size: 85px;
+    font-weight: bold;
+}
+.Banner-description{
+    font-size: 18px;
+}
+.card-type{
+    max-width: 585px; 
+}
+.contact-butt{
+    font-weight: bold;
+    font-size: 20px;
+    padding: 18px 35px 19px 36px;
+    color: #FD6E0A;
+    background-color: white;
+    border-radius: 10px;
+    border-color: #FD6E0A;
+    max-width: 160px;
+}
+.header{
+    background-image: url('../images/developer.png'), url('../images/header_bg.png');
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+    background-color: #FFF8F3;
+
+}
+
+
